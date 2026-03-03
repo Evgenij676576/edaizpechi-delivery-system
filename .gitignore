@@ -1,0 +1,20 @@
+# IDE files
+.idea/
+*.iml
+
+# Build files
+build/
+out/
+target/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
